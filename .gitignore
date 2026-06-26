@@ -1,21 +1,5 @@
-# Terraform files
 .terraform/
-
-# Terraform state files
 *.tfstate
 *.tfstate.*
-
-# Terraform variable files
 *.tfvars
-*.tfvars.json
-
-# Crash log files
-crash.log
-
-
-
-# Terraform lock file (optional)
 .terraform.lock.hcl
-
-
-
